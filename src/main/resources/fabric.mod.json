@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "streckenmesser",
+  "version": "${version}",
+  "name": "Streckenmesser",
+  "description": "Misst Strecken (z. B. Tunnel) per /strecke start und /strecke ende.",
+  "authors": ["Du"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.streckenmesser.Streckenmesser"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
